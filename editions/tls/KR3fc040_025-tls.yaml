@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc040/tls/v1/juan/25
+seq: 25
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 同度記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc040.xml
+hash: sha256:e46951c9598b89ff1ef567822671aeae5c64c02dbc67e9946b0b8d842070d09a

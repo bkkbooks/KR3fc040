@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc040/tls/v1/juan/18
+seq: 18
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 而釣以三十秉細草曰今三十斤得古秤一千九百二十兩四錢四分一釐九豪二絲而石以四乘細草曰今百二十斤得古秤七千六百八十兩四錢二分七釐六豪八絲而百釣以二十五乘一也細草曰今三千斤在古秤為一十九萬二千二百三十三兩一釐九分二豪釐
+  hash: sha256:503aa27d5070e7b093c890f204ac7e07ad2d34293a43f0987c691e4bf31e5518
+metadata:
+  title: 同度記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc040.xml
+hash: sha256:28452524ae62d9b792911371b4469a0162640ff1fc3c24aa187eac8093c1635b

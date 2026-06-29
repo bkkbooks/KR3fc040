@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc040/tls/v1/juan/29
+seq: 29
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 旁空附兩節九寸六寸六寸底二節六寸四寸底中空附一尺八寸三寸二頁底篇附一尺二頁四須四頁陶度附兩節九寸七寸二頁六寸底二節六寸二頁上長五尺七寸余四寸寬二尺三寸墻長五尺七寸余四寸高一尺九寸底長五尺三寸厚三寸五分寬二尺五寸大圓附兩節一尺二頁八寸二頁二節七寸二頁札丰兩節七寸二頁五寸底二節五寸二頁底六札二節九寸二頁七寸底和一頁二節六寸五寸五底儒附三節五札附
+  hash: sha256:446bdc01e072821171906b61f02ebb8d931d7abe0898e5e35df5bf99fc67b4ac
+metadata:
+  title: 同度記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc040.xml
+hash: sha256:7739838935ee71fd8a97674054a8f720971fd9eabaedc20071dfb0aff3dd1185

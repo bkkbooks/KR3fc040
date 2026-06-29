@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc040/tls/v1/juan/4
+seq: 4
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 日力遂附於下乾隆庚寅闰五阎里孔汪
+  hash: sha256:edf6807b8e9dbcb5c2a1db823868b0bbdb98895b276c853ab3dbcdd9a8cc7759
+metadata:
+  title: 同度記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc040.xml
+hash: sha256:2378bd8be24e73990f2361d4088ef01083dae5a639325054e9ed056595bade21
