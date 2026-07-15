@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 日力遂附於下乾隆庚寅闰五阎里孔汪
-  hash: sha256:edf6807b8e9dbcb5c2a1db823868b0bbdb98895b276c853ab3dbcdd9a8cc7759
+  text: 日力遂附於下乾隆庚寅閏五閻里孔汪
+  hash: sha256:64385ad7c0fff0ba4491482f5d084d0341daab4ea6ab962982023fca96cd25b1
 metadata:
   title: 同度記
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc040.xml
-hash: sha256:2378bd8be24e73990f2361d4088ef01083dae5a639325054e9ed056595bade21
+hash: sha256:481ee5c260f0d8c1fa009e9f82dbf831010aab2fdcfb316cb81a963147d7b233

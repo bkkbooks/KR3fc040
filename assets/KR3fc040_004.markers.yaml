@@ -5,6 +5,8 @@ markers:
   body:
   - {type: 'tls:seg', offset: 0, content: '', id: KR3fc040_tls_001-p2.s1}
   - {type: line-break, offset: 0, content: '', id: KX_1}
+  - {type: substitution, offset: 10, original: 闰, replacement: 閏, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16565}}
+  - {type: substitution, offset: 12, original: 阎, replacement: 閻, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17351}}
   - {type: punctuation, offset: 15, content: □, id: KR3fc040_tls_004-bkkpn1}
   back: []
-hash: sha256:6aed38046adcc1b46e0b16e90ea74e37665a5d42c7ec22add288208df40fcc06
+hash: sha256:c6f01015eccf5e8e0f13a2fcff21b10c0a7a63c9a3b58184ccd802182044bdea
